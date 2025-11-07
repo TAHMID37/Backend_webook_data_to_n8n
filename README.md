@@ -60,6 +60,6 @@ Health check endpoint to verify the API is running.
 
 The n8n webhook URL is configured in `main.py`:
 ```python
-WEBHOOK_URL = "https://tahmid690.app.n8n.cloud/webhook/b4158c34-5832-4e63-ae88-f2ff75a79e7b"
+WEBHOOK_URL = "Add youre Url"
 ```
 # Backend_webook_data_to_n8n
